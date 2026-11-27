@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>협곡 업로더 (hideonchest)</title>
+<meta name="description" content="협곡 업로더(hideonchest): '협곡의 사랑은 가슴이 시킨다' 유튜브 채널 운영자가 자기 채널에 쇼츠를 올리기 위해 쓰는 개인용 업로드 도구 / A personal upload tool used only by the owner of one YouTube channel.">
+<!-- GOOGLE_SITE_VERIFICATION: Google Search Console에서 받은 meta 태그를 이 줄 아래에 붙여 넣으세요 -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">협곡 업로더 <span>hideonchest</span></p>
+    <nav aria-label="언어 / Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="privacy.html">개인정보처리방침 · Privacy</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="ko" lang="ko">
+  <h1>협곡 업로더 (hideonchest)</h1>
+  <p class="lead">유튜브 채널 <b>'협곡의 사랑은 가슴이 시킨다'</b> 운영자가 <b>자기 채널에만</b> 쇼츠를 올리기 위해 직접 만들어 쓰는 개인용 업로드 도구입니다. 일반 사용자에게 제공하는 서비스가 아닙니다.</p>
+
+  <h2>하는 일</h2>
+  <ul>
+    <li>운영자가 만든 쇼츠 영상과 제목·설명·태그를 운영자 본인의 채널에 올리고, 정해진 시각에 공개되도록 예약합니다.</li>
+    <li>올린 영상을 팀별 재생목록에 넣고, 운영자가 만든 한국어 자막(SRT)을 등록합니다.</li>
+    <li>올리기 전 미리보기를 보여 주고, 운영자가 승인한 경우에만 실제로 올립니다.</li>
+    <li>로그인한 채널이 미리 고정해 둔 채널과 다르면 아무것도 올리지 않고 멈춥니다.</li>
+  </ul>
+
+  <h2>Google 계정 권한</h2>
+  <table>
+    <thead><tr><th>권한 (scope)</th><th>쓰는 곳</th></tr></thead>
+    <tbody>
+      <tr><td><code>youtube.upload</code></td><td>운영자 채널에 영상 업로드</td></tr>
+      <tr><td><code>youtube.readonly</code></td><td>로그인한 채널의 ID·이름 확인(다른 채널 업로드 방지), 최근 업로드·재생목록·자막 목록 확인(중복 방지)</td></tr>
+      <tr><td><code>youtube.force-ssl</code></td><td>올린 영상의 설정 수정(예: AI 사용 표시), 재생목록 만들기·영상 추가, 자막 등록</td></tr>
+    </tbody>
+  </table>
+
+  <h2>데이터 처리 요약</h2>
+  <ul>
+    <li>별도의 서버·데이터베이스·클라우드 저장소가 없습니다. 프로그램은 운영자 PC에서만 실행됩니다.</li>
+    <li>로그인 토큰과 기록은 운영자 PC의 로컬 폴더에만 저장되며, 이 웹사이트나 저장소에 올리지 않습니다.</li>
+    <li>Google 사용자 데이터를 판매·광고·분석·AI 모델 학습에 쓰지 않습니다.</li>
+  </ul>
+  <p>자세한 내용: <a href="privacy.html#ko">개인정보처리방침</a></p>
+
+  <h2>운영자·문의</h2>
+  <p>운영: 유튜브 채널 '협곡의 사랑은 가슴이 시킨다' 운영자<br>문의: <a href="mailto:hideonchest@gmail.com">hideonchest@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+  <h1>Hyeopgok Uploader (hideonchest)</h1>
+  <p class="lead">A personal upload tool built and used by the owner of the YouTube channel <b>“협곡의 사랑은 가슴이 시킨다”</b> to publish Shorts <b>to that channel only</b>. It is not a service offered to the public.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Uploads Shorts that the operator made, with their titles, descriptions and tags, to the operator's own channel and schedules when they go public.</li>
+    <li>Adds the uploaded videos to team playlists and uploads Korean caption files (SRT) written by the operator.</li>
+    <li>Shows a preview first and uploads only after the operator approves it.</li>
+    <li>Stops without uploading anything if the signed-in channel is not the channel the operator locked in advance.</li>
+  </ul>
+
+  <h2>Google account permissions</h2>
+  <table>
+    <thead><tr><th>Scope</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td><code>youtube.upload</code></td><td>Uploading videos to the operator's channel</td></tr>
+      <tr><td><code>youtube.readonly</code></td><td>Reading the signed-in channel's ID and name (to block uploads to any other channel); listing recent uploads, playlists and caption tracks (to prevent duplicates)</td></tr>
+      <tr><td><code>youtube.force-ssl</code></td><td>Updating settings of uploaded videos (e.g. the altered-content label), creating playlists and adding videos, uploading captions</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Data handling in short</h2>
+  <ul>
+    <li>There is no server, database or cloud storage. The program runs only on the operator's computer.</li>
+    <li>The sign-in token and records are stored only in a local folder on that computer and are never published to this website or its repository.</li>
+    <li>Google user data is not sold, and not used for advertising, analytics or training AI models.</li>
+  </ul>
+  <p>Details: <a href="privacy.html#en">Privacy Policy</a></p>
+
+  <h2>Operator and contact</h2>
+  <p>Operated by the owner of the YouTube channel “협곡의 사랑은 가슴이 시킨다”<br>Contact: <a href="mailto:hideonchest@gmail.com">hideonchest@gmail.com</a></p>
+</section>
+</main>
+
+<footer class="wrap"><p>© 2026 협곡 업로더 (hideonchest) · <a href="privacy.html">개인정보처리방침 · Privacy Policy</a></p></footer>
+</body>
+</html>
