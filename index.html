@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>협곡 업로더 (hideonchest)</title>
-<meta name="description" content="협곡 업로더(hideonchest): '협곡의 사랑은 가슴이 시킨다' 유튜브 채널 운영자가 자기 채널에 쇼츠를 올리기 위해 쓰는 개인용 업로드 도구 / A personal upload tool used only by the owner of one YouTube channel.">
+<meta name="description" content="협곡 업로더(hideonchest): '협곡의 사랑은 가슴이 시킨다' 유튜브 채널 운영자가 자기 채널에 쇼츠·롱폼을 올리고 현지화하기 위해 쓰는 개인용 업로드 도구 / A personal upload and localization tool used only by the owner of one YouTube channel.">
 <!-- GOOGLE_SITE_VERIFICATION: Google Search Console에서 받은 meta 태그를 이 줄 아래에 붙여 넣으세요 -->
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,20 +12,22 @@
 <header class="top">
   <div class="wrap">
     <p class="brand">협곡 업로더 <span>hideonchest</span></p>
-    <nav aria-label="언어 / Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="privacy.html">개인정보처리방침 · Privacy</a></nav>
+    <nav aria-label="언어 / Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="privacy.html">개인정보처리방침 · Privacy</a><a href="terms.html">서비스 약관 · Terms</a></nav>
   </div>
 </header>
 
 <main class="wrap">
 <section id="ko" lang="ko">
   <h1>협곡 업로더 (hideonchest)</h1>
-  <p class="lead">유튜브 채널 <b>'협곡의 사랑은 가슴이 시킨다'</b> 운영자가 <b>자기 채널에만</b> 쇼츠를 올리기 위해 직접 만들어 쓰는 개인용 업로드 도구입니다. 일반 사용자에게 제공하는 서비스가 아닙니다.</p>
+  <p class="lead">유튜브 채널 <b>'협곡의 사랑은 가슴이 시킨다'</b> 운영자가 <b>자기 채널에만</b> 쇼츠와 롱폼 영상을 올리고 현지화하기 위해 직접 만들어 쓰는 개인용 업로드 도구입니다. 일반 사용자에게 제공하는 서비스가 아닙니다.</p>
 
   <h2>하는 일</h2>
   <ul>
-    <li>운영자가 만든 쇼츠 영상과 제목·설명·태그를 운영자 본인의 채널에 올리고, 정해진 시각에 공개되도록 예약합니다.</li>
+    <li>운영자가 만든 쇼츠·롱폼 영상과 제목·설명·태그·썸네일을 운영자 본인의 채널에 올리고, 정해진 시각에 공개되도록 예약합니다.</li>
     <li>올린 영상을 팀별 재생목록에 넣고, 운영자가 만든 한국어 자막(SRT)을 등록합니다.</li>
-    <li>올리기 전 미리보기를 보여 주고, 운영자가 승인한 경우에만 실제로 올립니다.</li>
+    <li>해외 시청자를 위해 운영자 영상의 제목·설명(해시태그 포함)과 자막을 다른 언어로 등록합니다. 지금은 영어이고, 할당량 증설 승인 뒤 베트남어·중국어 번체·스페인어·포르투갈어(브라질)를 더할 계획입니다. 내레이션(음성)은 한국어 그대로입니다.</li>
+    <li>운영자 채널의 집계 통계(날짜·국가별 조회수, 시청 시간 등)를 읽기 전용으로 확인해 공개 일정과 현지화 언어를 정합니다.</li>
+    <li>올리기 전 미리보기 검사(길이, 공개 시각, 중복)를 하고, 검사를 통과하고 승인 코드가 맞을 때만 실제로 올립니다.</li>
     <li>로그인한 채널이 미리 고정해 둔 채널과 다르면 아무것도 올리지 않고 멈춥니다.</li>
   </ul>
 
@@ -35,7 +37,8 @@
     <tbody>
       <tr><td><code>youtube.upload</code></td><td>운영자 채널에 영상 업로드</td></tr>
       <tr><td><code>youtube.readonly</code></td><td>로그인한 채널의 ID·이름 확인(다른 채널 업로드 방지), 최근 업로드·재생목록·자막 목록 확인(중복 방지)</td></tr>
-      <tr><td><code>youtube.force-ssl</code></td><td>올린 영상의 설정 수정(예: AI 사용 표시), 재생목록 만들기·영상 추가, 자막 등록</td></tr>
+      <tr><td><code>youtube.force-ssl</code></td><td>올린 영상의 설정 수정(예: AI 사용 표시), 재생목록 만들기·영상 추가, 자막 등록, 현지화 제목·설명 등록</td></tr>
+      <tr><td><code>yt-analytics.readonly</code></td><td>운영자 채널의 집계 통계 읽기 (별도 토큰, 읽기 전용)</td></tr>
     </tbody>
   </table>
 
@@ -55,13 +58,15 @@
 
 <section id="en" lang="en">
   <h1>Hyeopgok Uploader (hideonchest)</h1>
-  <p class="lead">A personal upload tool built and used by the owner of the YouTube channel <b>“협곡의 사랑은 가슴이 시킨다”</b> to publish Shorts <b>to that channel only</b>. It is not a service offered to the public.</p>
+  <p class="lead">A personal upload tool built and used by the owner of the YouTube channel <b>“협곡의 사랑은 가슴이 시킨다”</b> to publish and localize Shorts and long-form videos <b>on that channel only</b>. It is not a service offered to the public.</p>
 
   <h2>What it does</h2>
   <ul>
-    <li>Uploads Shorts that the operator made, with their titles, descriptions and tags, to the operator's own channel and schedules when they go public.</li>
+    <li>Uploads Shorts and long-form videos that the operator made, with their titles, descriptions, tags and thumbnails, to the operator's own channel and schedules when they go public.</li>
     <li>Adds the uploaded videos to team playlists and uploads Korean caption files (SRT) written by the operator.</li>
-    <li>Shows a preview first and uploads only after the operator approves it.</li>
+    <li>Adds titles, descriptions (including hashtags) and captions in other languages to the operator's own videos for international viewers: English today, with Vietnamese, Traditional Chinese, Spanish and Brazilian Portuguese planned after the quota extension is approved. The Korean voice-over is not changed.</li>
+    <li>Reads the operator's own channel statistics (aggregate daily and per-country views, watch time and similar), read-only, to plan publishing times and localization languages.</li>
+    <li>Runs a preview check first (length, publish time, duplicates) and uploads only when the check passes and the approval code matches.</li>
     <li>Stops without uploading anything if the signed-in channel is not the channel the operator locked in advance.</li>
   </ul>
 
@@ -71,7 +76,8 @@
     <tbody>
       <tr><td><code>youtube.upload</code></td><td>Uploading videos to the operator's channel</td></tr>
       <tr><td><code>youtube.readonly</code></td><td>Reading the signed-in channel's ID and name (to block uploads to any other channel); listing recent uploads, playlists and caption tracks (to prevent duplicates)</td></tr>
-      <tr><td><code>youtube.force-ssl</code></td><td>Updating settings of uploaded videos (e.g. the altered-content label), creating playlists and adding videos, uploading captions</td></tr>
+      <tr><td><code>youtube.force-ssl</code></td><td>Updating settings of uploaded videos (e.g. the altered-content label), creating playlists and adding videos, uploading captions, adding localized titles and descriptions</td></tr>
+      <tr><td><code>yt-analytics.readonly</code></td><td>Reading the operator's own aggregate channel statistics (separate token, read-only)</td></tr>
     </tbody>
   </table>
 
@@ -88,6 +94,6 @@
 </section>
 </main>
 
-<footer class="wrap"><p>© 2026 협곡 업로더 (hideonchest) · <a href="privacy.html">개인정보처리방침 · Privacy Policy</a></p></footer>
+<footer class="wrap"><p>© 2026 협곡 업로더 (hideonchest) · <a href="privacy.html">개인정보처리방침 · Privacy Policy</a> · <a href="terms.html">서비스 약관 · Terms of Service</a></p></footer>
 </body>
 </html>
